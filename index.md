@@ -34,6 +34,7 @@
 ## Shiny Server for College of Engineering
 # [Vim](Vim)
 # [RegExp](RegExp)
+# IDE - [Visual Studio Code](VS Code)
 # Blockchain
 ## [Hadhat](Hadhat)
 # Epic
